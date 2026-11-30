@@ -206,7 +206,7 @@ A two-page interactive Power BI report (1920 × 1080) consolidates the findings.
 
 - **Slicers:** Year and Region.
 
-![dashboard 2](https://github.com/ojigwejoyonyii/Adventureworks_sales_performance_analysis/blob/main/Image/DASHBOARD%202.PNG)
+![dashboard 2](https://github.com/ojigwejoyonyii/Adventureworks_sales_performance_analysis/blob/main/Image/Readme%20Image/image11.png)
 
 The slicers filter every visual on their page through the model relationships, so users can answer questions that are not obvious from the static charts, for example the revenue of one subcategory in one region in one year.
 
